@@ -31,5 +31,5 @@ stack-data==0.6.3
 tomli==2.2.1
 traitlets==5.14.3
 tzdata==2025.1
-urllib3==2.3.0
+urllib3==2.7.0
 wcwidth==0.2.13
